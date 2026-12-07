@@ -3,7 +3,7 @@ import java.util.Properties
 plugins {
     // Built-in Kotlin is opted out of in gradle.properties.
     id("com.android.application") version "9.5.3"
-    id("org.jetbrains.kotlin.android") version "2.4.21"
+    id("org.jetbrains.kotlin.android") version "2.5.0"
     id("org.jetbrains.kotlin.plugin.compose") version "2.4.21"
 }
 
