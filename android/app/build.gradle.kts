@@ -84,7 +84,7 @@ dependencies {
     // PebbleKit2: primary watch transport (Core app >= 1.0.7.7).
     // The Classic intent transport in PebbleTransport.kt stays as fallback.
     implementation("io.rebble.pebblekit2:client:1.3.2")
-    implementation("androidx.core:core-ktx:1.19.1")
+    implementation("androidx.core:core-ktx:1.20.0")
     implementation("androidx.appcompat:appcompat:1.8.0")
     implementation("com.google.android.material:material:1.14.0")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
